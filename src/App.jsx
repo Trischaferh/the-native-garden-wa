@@ -6,9 +6,15 @@ import Gallery from './pages/Gallery'
 import About from './pages/About'
 import Contact from './pages/Contact'
 
+import Header from './components/Header'
+import Navigation from './components/Navigation'
+import Footer from './components/Footer'
+
 function App() {
   return (
     <BrowserRouter>
+      <Header />
+      <Navigation />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/plants" element={<Plants />} />
@@ -16,6 +22,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
   )
 }
