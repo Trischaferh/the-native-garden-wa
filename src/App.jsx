@@ -1,10 +1,22 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import Home from './pages/Home'
+import Plants from './pages/Plants'
+import Gallery from './pages/Gallery'
+import About from './pages/About'
+import Contact from './pages/Contact'
+
 function App() {
   return (
-    <main className="min-h-screen flex items-center justify-center bg-green-100">
-      <h1 className="text-4xl font-bold text-green-900">
-        The Native Garden WA
-      </h1>
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/plants" element={<Plants />} />
+        <Route path="/gallery" element={<Gallery />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
